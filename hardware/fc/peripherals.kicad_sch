@@ -3622,12 +3622,12 @@
 		(uuid "4d8f81de-5d3e-4eec-9816-31151e531aca")
 	)
 	(no_connect
-		(at 156.21 149.86)
-		(uuid "5645b24f-f7f0-437d-99de-0bce332cec8a")
-	)
-	(no_connect
 		(at 236.22 50.8)
 		(uuid "5a04ae3a-bac6-4097-abec-4a41a9b21062")
+	)
+	(no_connect
+		(at 156.21 154.94)
+		(uuid "83c1d426-c765-48e1-b124-4d12a16fb192")
 	)
 	(no_connect
 		(at 156.21 73.66)
@@ -3780,7 +3780,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 119.38) (xy 156.21 119.38)
+			(xy 158.75 121.92) (xy 156.21 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3790,7 +3790,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 121.92) (xy 158.75 121.92)
+			(xy 156.21 119.38) (xy 158.75 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3990,6 +3990,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 149.86) (xy 158.75 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "470a29c5-411e-4d3b-ad07-99850ca1d79f")
+	)
+	(wire
+		(pts
 			(xy 139.7 82.55) (xy 139.7 85.09)
 		)
 		(stroke
@@ -4047,6 +4057,16 @@
 			(type default)
 		)
 		(uuid "56786f30-bbd7-4518-aeb3-b2ba70d5cd22")
+	)
+	(wire
+		(pts
+			(xy 156.21 157.48) (xy 161.29 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d4d4d16-5886-433b-9a54-00344b028de4")
 	)
 	(wire
 		(pts
@@ -4120,16 +4140,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 154.94) (xy 158.75 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "749df2c5-2c01-471d-9674-4e54fdfc4652")
-	)
-	(wire
-		(pts
 			(xy 139.7 95.25) (xy 139.7 92.71)
 		)
 		(stroke
@@ -4180,13 +4190,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 157.48) (xy 161.29 157.48)
+			(xy 156.21 149.86) (xy 158.75 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "80ca927f-fc73-498e-8a82-e40e25f78748")
+		(uuid "822dfa25-9266-4e7b-bb45-c9d116341114")
 	)
 	(wire
 		(pts
@@ -4230,13 +4240,13 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 154.94) (xy 158.75 160.02)
+			(xy 156.21 152.4) (xy 161.29 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8c5b51d4-1c1e-471c-9767-49dc53bc281d")
+		(uuid "8d717863-1922-46dc-9aec-e545691462af")
 	)
 	(wire
 		(pts
@@ -4257,16 +4267,6 @@
 			(type default)
 		)
 		(uuid "8fb63b51-5a0a-43d3-ba91-7ced93289928")
-	)
-	(wire
-		(pts
-			(xy 156.21 152.4) (xy 158.75 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9147a5f6-d482-48cb-a443-0ba29506813b")
 	)
 	(wire
 		(pts
@@ -4427,16 +4427,6 @@
 			(type default)
 		)
 		(uuid "c6c3021a-b6d2-4140-b05a-3e310d61838a")
-	)
-	(wire
-		(pts
-			(xy 156.21 147.32) (xy 158.75 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca9d009f-9121-4ee7-b202-adfb27acdd63")
 	)
 	(wire
 		(pts
@@ -4667,6 +4657,16 @@
 			(type default)
 		)
 		(uuid "fd03ad90-e6db-45e1-a050-7b45c7be9a24")
+	)
+	(wire
+		(pts
+			(xy 156.21 147.32) (xy 158.75 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7b5ced-399f-430e-9491-7e97e7dc76c7")
 	)
 	(wire
 		(pts
@@ -5028,7 +5028,7 @@
 	)
 	(global_label "V_5V"
 		(shape input)
-		(at 161.29 157.48 0)
+		(at 158.75 147.32 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5038,7 +5038,7 @@
 		)
 		(uuid "c2dfb35e-22d5-4654-b492-10ba3e9b5fc3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.6295 157.48 0)
+			(at 166.0895 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5100,7 +5100,7 @@
 	)
 	(hierarchical_label "VTX_IN"
 		(shape output)
-		(at 158.75 152.4 0)
+		(at 161.29 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5111,7 +5111,7 @@
 	)
 	(hierarchical_label "VTX_SA"
 		(shape output)
-		(at 158.75 147.32 0)
+		(at 161.29 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5155,7 +5155,7 @@
 	)
 	(hierarchical_label "ELRS_RX"
 		(shape input)
-		(at 158.75 119.38 0)
+		(at 158.75 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5177,7 +5177,7 @@
 	)
 	(hierarchical_label "ELRS_TX"
 		(shape output)
-		(at 158.75 121.92 0)
+		(at 158.75 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)

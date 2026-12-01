@@ -3201,10 +3201,6 @@
 		(uuid "0604a6d6-b494-4fec-b9c5-d05aec849a1c")
 	)
 	(no_connect
-		(at 128.27 93.98)
-		(uuid "1a43d515-4bac-4da9-b46b-96435f9e1649")
-	)
-	(no_connect
 		(at 128.27 88.9)
 		(uuid "1e58eedc-a10d-48a7-83cb-3a6f855422e6")
 	)
@@ -3223,6 +3219,10 @@
 	(no_connect
 		(at 77.47 134.62)
 		(uuid "6e3479af-796d-4154-9bc4-ebe0c7d3ef6a")
+	)
+	(no_connect
+		(at 128.27 93.98)
+		(uuid "9cb58b02-ad2a-4dea-a03a-0647c9b50078")
 	)
 	(no_connect
 		(at 77.47 124.46)
@@ -3415,6 +3415,16 @@
 			(type default)
 		)
 		(uuid "038b237f-9e5c-4a3f-8714-29e50db86dad")
+	)
+	(wire
+		(pts
+			(xy 128.27 96.52) (xy 138.43 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "062cd461-9d9d-49c4-9239-1d2cd5a9c0a2")
 	)
 	(bus
 		(pts
@@ -4105,16 +4115,6 @@
 			(type default)
 		)
 		(uuid "6ed8d47a-980f-4628-8d01-b2c35330dfc7")
-	)
-	(wire
-		(pts
-			(xy 128.27 96.52) (xy 138.43 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f9e8ef1-7b5c-4be9-b9f9-0c96e0c9568c")
 	)
 	(bus
 		(pts
@@ -5356,6 +5356,16 @@
 		)
 		(uuid "9fda50f5-2a02-4969-94bb-c0dff26212f1")
 	)
+	(label "VTX_SA"
+		(at 138.43 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "acbed2c8-4cb5-4398-8e23-c92d1a799eee")
+	)
 	(label "IMU.nCS"
 		(at 138.43 111.76 180)
 		(effects
@@ -5505,16 +5515,6 @@
 			(justify right bottom)
 		)
 		(uuid "de39e4f0-f05d-4631-826a-a1a7ccb07d8c")
-	)
-	(label "VTX_SA"
-		(at 138.43 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "df8b005f-49c9-43b8-9c48-e144d9d77710")
 	)
 	(label "LED1"
 		(at 138.43 160.02 180)
