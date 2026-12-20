@@ -662,6 +662,16 @@
 		)
 		(uuid "0f219384-ba16-41dc-96a8-f92e8307a739")
 	)
+	(text "(BMI270; LSM6DSV32X)"
+		(exclude_from_sim no)
+		(at 150.622 117.348 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1e994df1-dc74-407c-813c-2a75f6a6dede")
+	)
 	(junction
 		(at 138.43 81.28)
 		(diameter 0)
@@ -1531,7 +1541,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LSM6DSK320X / BMI270"
+		(property "Value" "LSM6DSK320X"
 			(at 139.3033 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
